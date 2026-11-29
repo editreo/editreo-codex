@@ -1,0 +1,20 @@
+{
+  "name": "editreo",
+  "interface": {
+    "displayName": "Editreo"
+  },
+  "plugins": [
+    {
+      "name": "editreo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/editreo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

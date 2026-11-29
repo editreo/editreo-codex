@@ -1,0 +1,42 @@
+{
+  "name": "editreo",
+  "version": "1.0.0",
+  "description": "Editreo video editing styles for Codex: raw talking-head video in, finished 9:16 reel out. Needs an Editreo subscription key.",
+  "author": {
+    "name": "Marketing Musthak",
+    "url": "https://instagram.com/marketing.musthak"
+  },
+  "homepage": "https://editreo.com",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "video",
+    "reels",
+    "editing",
+    "remotion",
+    "captions",
+    "shorts"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Editreo",
+    "shortDescription": "Raw talking-head video in, finished 9:16 reel out",
+    "longDescription": "Edit talking-head videos in Editreo's styles (Neon Frame, Lumen Cinematic, Skyline Stance and more) with captions, motion graphics and sound. Needs an Editreo subscription key from editreo.com.",
+    "developerName": "Marketing Musthak",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://editreo.com",
+    "privacyPolicyURL": "https://editreo.com/privacy/",
+    "termsOfServiceURL": "https://editreo.com/terms/",
+    "defaultPrompt": [
+      "Activate my Editreo key",
+      "Edit my video in the Neon Frame style"
+    ],
+    "brandColor": "#D97757",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
+}
