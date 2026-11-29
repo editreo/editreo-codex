@@ -3,7 +3,8 @@ name: setup
 description: Check, install and test everything Editreo needs for AI video editing on Windows or Mac - FFmpeg, yt-dlp, Whisper (transcripts and captions), Remotion, Hyperframes, Node.js and Python. Installs only what is missing. Use before the first edit on a computer, when the session note says tools are missing, or when the user asks to set up Editreo.
 ---
 
-> Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command). Run every `editreo` command outside the sandbox with network access: it calls api.editreo.com and keeps the license in ~/.editreo.
+> Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).
+> Run every `editreo` command, `editreo doctor` included, and every setup install command (winget, brew, pip, npm) with escalated permissions, outside the sandbox, with network access. Inside the sandbox Windows hides winget and other installed tools, so `editreo doctor` wrongly reports them MISSING; never tell the user to install a tool based on a sandboxed doctor run.
 
 Set up everything needed for AI video editing on this computer: FFmpeg, yt-dlp, Whisper (for transcripts and captions), Remotion, Hyperframes, Node.js and Python.
 

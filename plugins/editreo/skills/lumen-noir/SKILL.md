@@ -3,7 +3,8 @@ name: lumen-noir
 description: Edit talking-head videos in the Lumen Noir style: dark noir 9:16 reels with a giant glowing keyword behind the speaker, word-timed captions and sound design. Editreo subscription style; use when the user asks for lumen-noir or this look.
 ---
 
-> Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command). Run every `editreo` command outside the sandbox with network access: it calls api.editreo.com and keeps the license in ~/.editreo.
+> Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).
+> Run every `editreo` command, `editreo doctor` included, and every setup install command (winget, brew, pip, npm) with escalated permissions, outside the sandbox, with network access. Inside the sandbox Windows hides winget and other installed tools, so `editreo doctor` wrongly reports them MISSING; never tell the user to install a tool based on a sandboxed doctor run.
 
 # lumen-noir (Editreo)
 

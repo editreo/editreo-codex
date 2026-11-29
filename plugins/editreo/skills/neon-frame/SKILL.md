@@ -3,7 +3,8 @@ name: neon-frame
 description: Edit talking-head videos in the Neon Frame style: 9:16 reels with glowing italic key words inside a design-tool selection frame, flash washes and black glow scenes. Editreo subscription style; use when the user asks for neon-frame or this look.
 ---
 
-> Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command). Run every `editreo` command outside the sandbox with network access: it calls api.editreo.com and keeps the license in ~/.editreo.
+> Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).
+> Run every `editreo` command, `editreo doctor` included, and every setup install command (winget, brew, pip, npm) with escalated permissions, outside the sandbox, with network access. Inside the sandbox Windows hides winget and other installed tools, so `editreo doctor` wrongly reports them MISSING; never tell the user to install a tool based on a sandboxed doctor run.
 
 # neon-frame (Editreo)
 
