@@ -10,7 +10,8 @@ Needs an Editreo subscription key from [editreo.com](https://editreo.com).
    (Codex CLI: `codex plugin marketplace add editreo/editreo-codex`.)
 2. On the **Personal** tab, click **+** next to **Editreo**.
 3. Open **Settings > Hooks**, click Editreo's **need review**, then **Trust all**. Editreo needs its hooks for the license check.
-4. Switch to **Codex** and start a **New chat** in your video folder. Send your activation line from app.editreo.com > My key:
+4. Click **ChatGPT** at the top left, choose **Codex**, and start a **New chat** in your video folder.
+   Use Codex, not the **Work** tab: Work runs in the cloud and can't edit files on your computer. Send your activation line from app.editreo.com > My key:
 
    ```
    $editreo:activate ER-XXXX-XXXX-XXXX-XXXX
