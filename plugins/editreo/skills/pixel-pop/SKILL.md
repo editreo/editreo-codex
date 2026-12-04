@@ -1,6 +1,6 @@
 ---
 name: pixel-pop
-description: Edit podcast and interview clips in the Pixel Pop style: bright infographic 9:16 reels with chest captions, photo cut-outs, pixel art and word reveals. Editreo subscription style; use when the user asks for pixel-pop or this look.
+description: "Edit podcast and interview clips in the Pixel Pop style: bright infographic 9:16 reels with chest captions, photo cut-outs, pixel art and word reveals. Editreo subscription style; use when the user asks for pixel-pop or this look."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

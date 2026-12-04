@@ -1,6 +1,6 @@
 ---
 name: activate
-description: Activate an Editreo license key on this computer. Use when the user gives a key starting with ER- or asks to activate Editreo.
+description: "Activate an Editreo license key on this computer. Use when the user gives a key starting with ER- or asks to activate Editreo."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

@@ -1,6 +1,6 @@
 ---
 name: edit
-description: Edit a video in any Editreo style by name or id, including new styles added after this plugin version. Use when the user names an Editreo style that has no skill of its own, or asks to edit with Editreo in a given style.
+description: "Edit a video in any Editreo style by name or id, including new styles added after this plugin version. Use when the user names an Editreo style that has no skill of its own, or asks to edit with Editreo in a given style."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

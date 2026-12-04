@@ -1,6 +1,6 @@
 ---
 name: neon-frame
-description: Edit talking-head videos in the Neon Frame style: 9:16 reels with glowing italic key words inside a design-tool selection frame, flash washes and black glow scenes. Editreo subscription style; use when the user asks for neon-frame or this look.
+description: "Edit talking-head videos in the Neon Frame style: 9:16 reels with glowing italic key words inside a design-tool selection frame, flash washes and black glow scenes. Editreo subscription style; use when the user asks for neon-frame or this look."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

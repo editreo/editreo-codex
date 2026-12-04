@@ -1,6 +1,6 @@
 ---
 name: lumen-cinematic
-description: Edit talking-head videos in the Lumen Cinematic style: dark cinematic 9:16 reels with face-following camera, keyword zooms, glassy captions and sound design. Editreo subscription style; use when the user asks for lumen-cinematic or this look.
+description: "Edit talking-head videos in the Lumen Cinematic style: dark cinematic 9:16 reels with face-following camera, keyword zooms, glassy captions and sound design. Editreo subscription style; use when the user asks for lumen-cinematic or this look."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

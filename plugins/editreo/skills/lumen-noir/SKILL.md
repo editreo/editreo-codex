@@ -1,6 +1,6 @@
 ---
 name: lumen-noir
-description: Edit talking-head videos in the Lumen Noir style: dark noir 9:16 reels with a giant glowing keyword behind the speaker, word-timed captions and sound design. Editreo subscription style; use when the user asks for lumen-noir or this look.
+description: "Edit talking-head videos in the Lumen Noir style: dark noir 9:16 reels with a giant glowing keyword behind the speaker, word-timed captions and sound design. Editreo subscription style; use when the user asks for lumen-noir or this look."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

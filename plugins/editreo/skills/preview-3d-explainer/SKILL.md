@@ -1,6 +1,6 @@
 ---
 name: preview-3d-explainer
-description: Make a faceless 3D object explainer: one hero object that orbits, opens, cracks or explodes into labelled parts, with a narrator and typed captions. Editreo subscription style; use when the user asks for preview-3d-explainer or this look.
+description: "Make a faceless 3D object explainer: one hero object that orbits, opens, cracks or explodes into labelled parts, with a narrator and typed captions. Editreo subscription style; use when the user asks for preview-3d-explainer or this look."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

@@ -1,6 +1,6 @@
 ---
 name: styles
-description: List the Editreo styles and which ones the user's plan includes.
+description: "List the Editreo styles and which ones the user's plan includes."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

@@ -1,6 +1,6 @@
 ---
 name: realestate-pink
-description: Edit standing-presenter and property videos in the RealEstate Pink style: huge pink key words behind the speaker's head, white chest captions and glass result cards. Editreo subscription style; use when the user asks for realestate-pink or this look.
+description: "Edit standing-presenter and property videos in the RealEstate Pink style: huge pink key words behind the speaker's head, white chest captions and glass result cards. Editreo subscription style; use when the user asks for realestate-pink or this look."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

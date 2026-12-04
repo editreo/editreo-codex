@@ -1,6 +1,6 @@
 ---
 name: sky-theme
-description: Edit talking-head videos in the Sky Theme style: bright light-blue 9:16 reels with blue word blocks, roadmaps, step-by-step scenes and captions. Editreo subscription style; use when the user asks for sky-theme or this look.
+description: "Edit talking-head videos in the Sky Theme style: bright light-blue 9:16 reels with blue word blocks, roadmaps, step-by-step scenes and captions. Editreo subscription style; use when the user asks for sky-theme or this look."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

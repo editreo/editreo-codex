@@ -1,6 +1,6 @@
 ---
 name: cut-pauses
-description: Remove pauses and dead air from a talking video and nothing else: a clean, tight cut in one command. Editreo subscription style; use when the user asks for cut-pauses or this look.
+description: "Remove pauses and dead air from a talking video and nothing else: a clean, tight cut in one command. Editreo subscription style; use when the user asks for cut-pauses or this look."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).

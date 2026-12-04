@@ -1,6 +1,6 @@
 ---
 name: skyline-stance
-description: Edit standing-presenter and real-estate videos in the Skyline Stance style: light natural 9:16 reels with stacked key words, zoom ramps and proof cards. Editreo subscription style; use when the user asks for skyline-stance or this look.
+description: "Edit standing-presenter and real-estate videos in the Skyline Stance style: light natural 9:16 reels with stacked key words, zoom ramps and proof cards. Editreo subscription style; use when the user asks for skyline-stance or this look."
 ---
 
 > Codex: `editreo` in this skill means the Editreo CLI, `node "<folder of this SKILL.md>/../../bin/editreo"` (the Editreo session note prints the full command).
