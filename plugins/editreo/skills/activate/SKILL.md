@@ -8,6 +8,8 @@ description: "Activate an Editreo license key on this computer. Use when the use
 > When the style pack lists a free model or asset to download, download it yourself to the path it gives; don't ask the user to.
 > Codex stops a command that runs longer than its time limit, so start every long step (subject cutout or matte, Whisper transcription, Remotion or HyperFrames renders, model downloads, setup installs) in the background with its output going to a log file (Windows: `Start-Process` with `-RedirectStandardOutput`; Mac: `nohup ... > log 2>&1 &`), then check the log and the output file every minute until it finishes. Never start the same step twice: first check whether it is still running or already done.
 
+Setup comes first. If `editreo` fails because Node.js is missing (for example `node: command not found` or `node is not recognized`), do the $editreo:setup steps first (install Node.js and the missing video tools), then come back here.
+
 Run `editreo activate <the ER- key from the user's message>` in the shell and report the result in one or two lines.
 If no key was given, ask the user for the key from their Editreo welcome email.
 If it fails with "device limit reached", tell the user to email support to reset devices.
