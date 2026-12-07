@@ -3,6 +3,8 @@
 Editreo video editing styles for Codex in the ChatGPT desktop app: raw talking-head video in, finished 9:16 reel out.
 Needs an Editreo subscription key from [editreo.com](https://editreo.com).
 
+Website: [editreo.com](https://editreo.com) · Styles: [editreo.com/styles](https://editreo.com/styles/) · Setup guide: [Edit videos with ChatGPT](https://editreo.com/guides/edit-videos-with-chatgpt/)
+
 ## Install (once per computer)
 
 1. In the ChatGPT desktop app, open **Settings > Plugins**, click **Add**, then **Add a marketplace**.
